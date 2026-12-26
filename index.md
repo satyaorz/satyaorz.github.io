@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Home
-description: Backend systems (Go), security research, and writeups by satyaorz.
+description: Smart-contract security research, audit findings, and writeups by satyaorz.
 ---
 
 <section class="hero">
@@ -9,37 +9,17 @@ description: Backend systems (Go), security research, and writeups by satyaorz.
   <div>
     <h1>satyaorz</h1>
     <p class="alias">alias: <code>0xSatya</code></p>
-    <p class="muted">Backend systems (Go) · Security research</p>
+    <p class="muted">Smart-contract security researcher</p>
     <div class="link-row">
-      <a class="button" href="https://github.com/satyaorz">GitHub</a>
-      <a class="button" href="https://www.linkedin.com/in/satyaorz">LinkedIn</a>
       <a class="button" href="https://x.com/satyaorz">X</a>
+      <a class="button" href="https://www.linkedin.com/in/satyaorz">LinkedIn</a>
+      <a class="button" href="https://github.com/satyaorz">GitHub</a>
       <a class="button" href="/writeups/">Writeups</a>
     </div>
   </div>
 </section>
 
-## Projects
-
-<div class="card-grid">
-  <article class="card">
-    <h3><a href="https://github.com/satyaorz/stratadb">StrataDB</a></h3>
-    <p class="muted">Go · gRPC · Raft · LSM/WAL</p>
-    <p>Replicated key-value store with revision-based CAS, 3-voter Raft mode, and a failover demo verified via SHA-256 digests.</p>
-  </article>
-  <article class="card">
-    <h3><a href="https://github.com/satyaorz/dwdeie">DWDEIE</a></h3>
-    <p class="muted">Go · PostgreSQL · Redis · Prometheus</p>
-    <p>Async webhook delivery engine with transactional outbox, <code>SKIP LOCKED</code> workers, Redis concurrency caps, HMAC signing, and SSRF defense.</p>
-  </article>
-  <article class="card">
-    <h3><a href="https://github.com/satyaorz/medvault">MedVault</a></h3>
-    <p class="muted">Go · PostgreSQL · Redis · FastAPI · Next.js</p>
-    <p>Personal health record pipeline separating LLM extraction from deterministic validation and staged transactional writes.</p>
-  </article>
-</div>
-
-## Security
+## Findings
 
 <div class="table-wrap">
   <table>
